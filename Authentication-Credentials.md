@@ -46,4 +46,4 @@ IceCredentialStore current
 
 ## Troubleshooting
 
-For troubleshooting, please refer to the [README's F.A.Q. section](https://github.com/pharo-vcs/iceberg#faq), which is the curret source to handle several issues with authentication.
+For troubleshooting, please refer to the [F.A.Q. section](https://github.com/pharo-vcs/iceberg/wiki/FAQ), which is the current source to handle several issues with authentication.
